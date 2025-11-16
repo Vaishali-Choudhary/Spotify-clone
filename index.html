@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify-Web Player</title>
+    <link rel="stylesheet" href="utility.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container flex bg-black">
+        <div class="left">
+            <div class="home bg-gray rounded m1 p1">
+                <div class="logo">
+                    <img class="invert" src="./img/logo.svg" alt="logo" width="100px">
+                    <img class="invert close" src="./img/icons8-cross-32.png" alt="close">
+                </div>
+                <ul>
+                    <li><img class="invert" width="25px" src="./img/home.svg" alt="home">Home</li>
+                    <li><img class="invert" width="25px" src="./img/search.svg" alt="home">Search</li>
+                </ul>
+            </div>
+            <div class="library bg-gray rounded m1 p1">
+                <div class="heading">
+                    <img class="invert" width="25px" src="./img/playlist.svg" alt="library"> 
+                    <p>Your Library</p>
+                </div>
+                <div class="songList">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="footer p1">
+                    <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+                </div>
+            </div>
+        </div>
+        <div class="right bg-gray rounded">
+            <div class="header">
+                <div class="nav">
+                    <img src="./img/icons8-hamburger-32.png" alt="" class="hamburger invert">
+                    <img class="invert" src="./img/left(16).png" alt="left" height="23px" width="25px">
+                    <img class="invert" src="./img/right(16).png" alt="right" height="23px" width="25px">
+                </div>
+                <div class="buttons">
+                    <button class="signupbtn">Sign Up</button>
+                    <button class="loginbtn">Log In</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h2>Spotify Playlists</h2>
+                <div class="cardContainer">
+                    
+                </div>
+                <div class="playbar">
+                    <div class="above">
+                        <div class="songinfo"></div>
+                        <div class="songbuttons">
+                            <img id="previous" src="./img/prevsong.svg" alt="previous song" class="invert">
+                            <img id="play" src="./img/playerPlay(32).png" alt="play" class="invert">
+                            <img id="next" src="./img/nextsong.svg" alt="next song" class="invert">
+                        </div>
+                        <div class="timevol">
+                            <div class="songtime"></div>
+                            <div class="volume">
+                                <img class="invert" src="./img/volume.png" alt="" height="25px" width="25px">
+                                <div class="range">
+                                    <input type="range" name="volume" style="cursor: pointer; height: 7px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="seekbar">
+                        <div class="rectangle"></div>
+                        <div class="circle"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
